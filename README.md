@@ -5,7 +5,9 @@
 <p align="center">Studio rekam layar dan live streaming yang ringan untuk Windows dan macOS, ditulis dengan Rust.<br>
 <em>A lightweight native recording and live streaming studio for Windows and macOS, written in Rust.</em></p>
 
-![Subtitle langsung dan maskot di scene GG Stream](images/subtitle.png)
+![Cuplikan GG Stream](images/promo.gif)
+
+[Tonton video promo (MP4)](images/promo.mp4)
 
 ## Fitur
 
@@ -15,10 +17,23 @@
 - **VTuber dan studio 2D/3D.** Maskot, avatar, dan objek yang bereaksi pada pintasan, chat, menang, atau kalah.
 - **Transisi dari animasi sendiri.** Pakai MP4, MOV, GIF, WebP, APNG, atau folder gambar, dan atur kapan scene berganti.
 - **Banner dan papan skor.** Banner gambar atau video, skor, serta banner menang dan kalah.
+- **Streaming yang tahan gangguan.** RTMP/RTMPS, CBR, interval keyframe, sambung ulang otomatis, delay, dan multistream ke beberapa tujuan sekaligus.
+- **Pintasan global.** Mulai/hentikan rekaman, jeda, replay buffer, mute mic, dan skor dari keyboard.
+- **12 bahasa.** Termasuk Bahasa Indonesia, Inggris, Jepang, dan Portugis (Brasil).
 
-![Editor VTuber dan studio 2D/3D](images/studio.png)
+## Tampilan
 
-<img src="images/transisi.png" width="420" alt="Pengaturan transisi dengan animasi sendiri">
+| | |
+|---|---|
+| ![Rekam dan live dalam satu jendela](images/previews/preview-1.png) | ![VTuber dan studio 2D/3D](images/previews/preview-2.png) |
+| ![Transisi dari animasi sendiri](images/previews/preview-3.png) | ![Streaming ke banyak platform](images/previews/preview-4.png) |
+| ![Papan skor dan banner hasil](images/previews/preview-5.png) | ![Pintasan global](images/previews/preview-6.png) |
+
+Gambar 1–3 diambil dari GG Stream di macOS. Gambar 4–6 diambil dari antarmuka yang sama yang dijalankan di komputer uji. Animasi maskot di video adalah hasil render studio GG Stream sendiri.
+
+## Teknologi
+
+Rust 2024 · egui/eframe · Media Foundation & Direct3D 11 (Windows) · ScreenCaptureKit & VideoToolbox (macOS) · whisper.cpp / pengenal suara macOS · MediaPipe (pelacakan wajah, tangan, badan) · lebih dari 570 tes otomatis, uji fuzz untuk penulis MP4, dan CI di Windows dan macOS.
 
 ## Unduh
 
@@ -31,6 +46,6 @@ Belum ada versi yang diterbitkan. Nanti versi Windows dan macOS tersedia di hala
 
 ## Tentang repo ini
 
-Repo ini adalah etalase dan tempat rilis GG Stream. Kode sumbernya tidak ada di sini.
+Repo ini adalah etalase dan tempat rilis GG Stream. Kode sumbernya ada di repo privat dan bisa diperlihatkan atas permintaan.
 
 GG Stream dikembangkan dari [Obs Lite](https://github.com/25Dark25/ObsLite) (Lisensi MIT, Copyright © 2026 Darkk).
