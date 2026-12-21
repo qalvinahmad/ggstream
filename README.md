@@ -1,51 +1,50 @@
-<p align="center"><img src="images/icon.png" width="128" alt="Ikon GG Stream"></p>
+<p align="center"><img src="images/icon.png" width="128" alt="GG Stream icon"></p>
 
 <h1 align="center">GG Stream</h1>
 
-<p align="center">Studio rekam layar dan live streaming yang ringan untuk Windows dan macOS, ditulis dengan Rust.<br>
-<em>A lightweight native recording and live streaming studio for Windows and macOS, written in Rust.</em></p>
+<p align="center">A lightweight native recording and live streaming studio for Windows and macOS, written in Rust.</p>
 
-![Cuplikan GG Stream](images/promo.gif)
+![GG Stream preview](images/promo.gif)
 
-[Tonton video promo (MP4)](images/promo.mp4)
+[Watch the promo video (MP4)](images/promo.mp4)
 
-## Fitur
+## Features
 
-- **Rekam dan live.** Layar, jendela, webcam, gambar, teks, dan halaman web dalam beberapa scene. Streaming ke YouTube, Twitch, Kick, atau server RTMP/RTMPS lain.
-- **Subtitle langsung.** Ucapan ditulis saat Anda berbicara, dengan nama dan warna berbeda untuk tiap orang. Suara diproses di komputer sendiri: memakai pengenal suara macOS, atau whisper.cpp di Windows.
-- **Chat dari beberapa platform.** Chat YouTube, Twitch, dan TikTok (lewat TikFinity) dalam satu layer yang tampilannya bisa diubah.
-- **VTuber dan studio 2D/3D.** Maskot, avatar, dan objek yang bereaksi pada pintasan, chat, menang, atau kalah.
-- **Transisi dari animasi sendiri.** Pakai MP4, MOV, GIF, WebP, APNG, atau folder gambar, dan atur kapan scene berganti.
-- **Banner dan papan skor.** Banner gambar atau video, skor, serta banner menang dan kalah.
-- **Streaming yang tahan gangguan.** RTMP/RTMPS, CBR, interval keyframe, sambung ulang otomatis, delay, dan multistream ke beberapa tujuan sekaligus.
-- **Pintasan global.** Mulai/hentikan rekaman, jeda, replay buffer, mute mic, dan skor dari keyboard.
-- **12 bahasa.** Termasuk Bahasa Indonesia, Inggris, Jepang, dan Portugis (Brasil).
+- **Record and go live.** Screen, window, webcam, image, text and web page sources across several scenes. Stream to YouTube, Twitch, Kick or any other RTMP/RTMPS server.
+- **Live captions.** Speech is written out as you talk, with a different name and colour for each speaker. Audio is processed on your own computer: the macOS speech recogniser, or whisper.cpp on Windows.
+- **Chat from several platforms.** YouTube, Twitch and TikTok (through TikFinity) chat in one layer whose look you can change.
+- **VTuber and 2D/3D studio.** Mascots, avatars and objects that react to shortcuts, chat, wins or losses.
+- **Transitions from your own animations.** Use MP4, MOV, GIF, WebP, APNG or an image folder, and set when the scene switches.
+- **Banners and scoreboard.** Image or video banners, a score, and win and loss banners.
+- **Resilient streaming.** RTMP/RTMPS, CBR, keyframe interval, automatic reconnect, delay, and multistreaming to several destinations at once.
+- **Global shortcuts.** Start/stop recording, pause, replay buffer, mic mute and score from the keyboard.
+- **12 languages.** Including Indonesian, English, Japanese and Brazilian Portuguese.
 
-## Tampilan
+## Screens
 
 | | |
 |---|---|
-| ![Rekam dan live dalam satu jendela](images/previews/preview-1.png) | ![VTuber dan studio 2D/3D](images/previews/preview-2.png) |
-| ![Transisi dari animasi sendiri](images/previews/preview-3.png) | ![Streaming ke banyak platform](images/previews/preview-4.png) |
-| ![Papan skor dan banner hasil](images/previews/preview-5.png) | ![Pintasan global](images/previews/preview-6.png) |
+| ![Record and go live in one window](images/previews/preview-1.png) | ![VTuber and 2D/3D studio](images/previews/preview-2.png) |
+| ![Transitions from your own animations](images/previews/preview-3.png) | ![Streaming to many platforms](images/previews/preview-4.png) |
+| ![Scoreboard and result banners](images/previews/preview-5.png) | ![Global shortcuts](images/previews/preview-6.png) |
 
-Gambar 1–3 diambil dari GG Stream di macOS. Gambar 4–6 diambil dari antarmuka yang sama yang dijalankan di komputer uji. Animasi maskot di video adalah hasil render studio GG Stream sendiri.
+Images 1–3 were captured from GG Stream on macOS. Images 4–6 were captured from the same interface running on a test machine. The mascot animation in the video was rendered by GG Stream's own studio.
 
-## Teknologi
+## Built with
 
-Rust 2024 · egui/eframe · Media Foundation & Direct3D 11 (Windows) · ScreenCaptureKit & VideoToolbox (macOS) · whisper.cpp / pengenal suara macOS · MediaPipe (pelacakan wajah, tangan, badan) · lebih dari 570 tes otomatis, uji fuzz untuk penulis MP4, dan CI di Windows dan macOS.
+Rust 2024 · egui/eframe · Media Foundation and Direct3D 11 (Windows) · ScreenCaptureKit and VideoToolbox (macOS) · whisper.cpp / macOS speech recogniser · MediaPipe (face, hand and body tracking) · more than 570 automated tests, fuzz tests for the MP4 writer, and CI on Windows and macOS.
 
-## Unduh
+## Download
 
-Belum ada versi yang diterbitkan. Nanti versi Windows dan macOS tersedia di halaman [Releases](https://github.com/qalvinahmad/ggstream/releases), dan GG Stream memeriksa pembaruan dari sana.
+No version has been published yet. Windows and macOS builds will be on the [Releases](https://github.com/qalvinahmad/ggstream/releases) page, and GG Stream checks for updates there.
 
-## Kebutuhan sistem
+## System requirements
 
-- macOS 13 atau lebih baru
-- Windows 64-bit
+- macOS 13 or later
+- 64-bit Windows
 
-## Tentang repo ini
+## About this repository
 
-Repo ini adalah etalase dan tempat rilis GG Stream. Kode sumbernya ada di repo privat dan bisa diperlihatkan atas permintaan.
+This repository is the GG Stream showcase and release page. The source code lives in a private repository and can be shown on request.
 
-GG Stream dikembangkan dari [Obs Lite](https://github.com/25Dark25/ObsLite) (Lisensi MIT, Copyright © 2026 Darkk).
+GG Stream is built on [Obs Lite](https://github.com/25Dark25/ObsLite) (MIT License, Copyright © 2026 Darkk).
